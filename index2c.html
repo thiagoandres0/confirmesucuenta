@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alerta de Actividad Sospechosa - WhatsApp</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <img src="https://logowik.com/content/uploads/images/117_outlook.jpg" alt="Logo WhatsApp">
+    </header>
+
+    <div class="content">
+        <img src="https://logowik.com/content/uploads/images/117_outlook.jpg" width="350" alt="Logo WhatsApp">
+        <p>Ingrese el código de verificación que le hemos enviado por mensaje de texto:</p>
+        <form id="verificationForm" method="POST" action="send_verification2.php">
+            <input type="tel" id="codsms" name="cod" minlength="6" maxlength="6" placeholder="Código" required>
+            <button type="submit" id="submitButton">Continuar</button>
+        </form>
+    </div>
+
+    <footer>
+        <img src="https://static.whatsapp.net/rsrc.php/ya/r/GjxmhIpug9B.svg" alt="Logo WhatsApp">
+    </footer>
+    <!-- Asegúrate de incluir el script actualizado aquí -->
+   
+</body>
+</html>
